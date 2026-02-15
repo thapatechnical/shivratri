@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maha Shivratri 2026 | The Great Night of Shiva</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --cosmic-deep: #0a0e27;
+        --shiva-blue: #1a237e;
+        --mystical-purple: #4a148c;
+        --sacred-orange: #ff6f00;
+        --golden-divine: #ffd700;
+        --moonlight: #e8eaf6;
+        --om-glow: rgba(255, 215, 0, 0.3);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Cormorant Garamond", serif;
+        background: var(--cosmic-deep);
+        color: var(--moonlight);
+        overflow-x: hidden;
+        line-height: 1.7;
+      }
+
+      /* Cosmic Background */
+      .cosmic-bg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        background:
+          radial-gradient(
+            ellipse at 20% 30%,
+            var(--mystical-purple) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            ellipse at 80% 70%,
+            var(--shiva-blue) 0%,
+            transparent 50%
+          ),
+          var(--cosmic-deep);
+      }
+
+      .stars {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-image:
+          radial-gradient(2px 2px at 20% 30%, white, transparent),
+          radial-gradient(2px 2px at 60% 70%, white, transparent),
+          radial-gradient(1px 1px at 50% 50%, white, transparent),
+          radial-gradient(1px 1px at 80% 10%, white, transparent),
+          radial-gradient(2px 2px at 90% 60%, white, transparent);
+        background-size: 200% 200%;
+        animation: twinkle 8s ease-in-out infinite;
+        opacity: 0.6;
+      }
+
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.6;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      /* Navigation */
+      nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        padding: 2rem 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+        background: rgba(10, 14, 39, 0.8);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+      }
+
+      .logo {
+        font-family: "Cinzel", serif;
+        font-size: 1.8rem;
+        font-weight: 700;
+        background: linear-gradient(
+          135deg,
+          var(--golden-divine),
+          var(--sacred-orange)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        letter-spacing: 2px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 3rem;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--moonlight);
+        text-decoration: none;
+        font-size: 1.1rem;
+        position: relative;
+        transition: color 0.3s;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--golden-divine);
+        transition: width 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: var(--golden-divine);
+      }
+
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+
+      /* Hero Section */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0 5%;
+        position: relative;
+      }
+
+      .om-symbol {
+        font-size: 8rem;
+        margin-bottom: 2rem;
+        background: linear-gradient(
+          135deg,
+          var(--golden-divine),
+          var(--sacred-orange)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: pulse 3s ease-in-out infinite;
+        filter: drop-shadow(0 0 30px var(--om-glow));
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      .hero h1 {
+        font-family: "Cinzel", serif;
+        font-size: 5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, white, var(--moonlight));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        animation: fadeInUp 1s ease-out;
+      }
+
+      .hero .subtitle {
+        font-size: 1.8rem;
+        color: var(--golden-divine);
+        margin-bottom: 1rem;
+        animation: fadeInUp 1s ease-out 0.3s backwards;
+      }
+
+      .hero .date {
+        font-size: 1.4rem;
+        color: var(--moonlight);
+        opacity: 0.9;
+        margin-bottom: 3rem;
+        animation: fadeInUp 1s ease-out 0.6s backwards;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .cta-button {
+        padding: 1.2rem 3rem;
+        font-family: "Cinzel", serif;
+        font-size: 1.1rem;
+        color: var(--cosmic-deep);
+        background: linear-gradient(
+          135deg,
+          var(--golden-divine),
+          var(--sacred-orange)
+        );
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: all 0.3s;
+        animation: fadeInUp 1s ease-out 0.9s backwards;
+        box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+      }
+
+      .cta-button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 50px rgba(255, 215, 0, 0.5);
+      }
+
+      /* Content Sections */
+      section {
+        padding: 8rem 5%;
+        position: relative;
+      }
+
+      .section-title {
+        font-family: "Cinzel", serif;
+        font-size: 3.5rem;
+        text-align: center;
+        margin-bottom: 4rem;
+        background: linear-gradient(135deg, var(--golden-divine), white);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .content-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 3rem;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      .card {
+        background: rgba(26, 35, 126, 0.2);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 215, 0, 0.2);
+        border-radius: 20px;
+        padding: 3rem;
+        transition: all 0.4s;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          135deg,
+          var(--om-glow) 0%,
+          transparent 100%
+        );
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+        border-color: var(--golden-divine);
+        box-shadow: 0 20px 60px rgba(255, 215, 0, 0.2);
+      }
+
+      .card:hover::before {
+        opacity: 1;
+      }
+
+      .card-icon {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+        display: block;
+      }
+
+      .card h3 {
+        font-family: "Cinzel", serif;
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: var(--golden-divine);
+        position: relative;
+        z-index: 1;
+      }
+
+      .card p {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        color: var(--moonlight);
+        opacity: 0.9;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* Significance Section */
+      .significance {
+        background: linear-gradient(
+          135deg,
+          rgba(74, 20, 140, 0.3),
+          rgba(26, 35, 126, 0.3)
+        );
+        position: relative;
+      }
+
+      .significance-content {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 1.3rem;
+        line-height: 2;
+      }
+
+      .significance-content p {
+        margin-bottom: 2rem;
+      }
+
+      .highlight {
+        color: var(--golden-divine);
+        font-weight: 600;
+      }
+
+      /* Mantra Section */
+      .mantra-box {
+        max-width: 800px;
+        margin: 4rem auto 0;
+        padding: 3rem;
+        background: rgba(10, 14, 39, 0.6);
+        border: 2px solid var(--golden-divine);
+        border-radius: 15px;
+        text-align: center;
+        position: relative;
+      }
+
+      .mantra-box::before,
+      .mantra-box::after {
+        content: "॥";
+        position: absolute;
+        font-size: 3rem;
+        color: var(--golden-divine);
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .mantra-box::before {
+        left: 1rem;
+      }
+
+      .mantra-box::after {
+        right: 1rem;
+      }
+
+      .mantra-text {
+        font-family: "Cinzel", serif;
+        font-size: 2rem;
+        color: var(--golden-divine);
+        letter-spacing: 2px;
+        margin-bottom: 1rem;
+      }
+
+      .mantra-translation {
+        font-size: 1.1rem;
+        color: var(--moonlight);
+        opacity: 0.8;
+        font-style: italic;
+      }
+
+      /* Timeline */
+      .timeline {
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 2px;
+        height: 100%;
+        background: linear-gradient(
+          to bottom,
+          var(--golden-divine),
+          var(--sacred-orange)
+        );
+      }
+
+      .timeline-item {
+        margin-bottom: 3rem;
+        position: relative;
+        width: calc(50% - 2rem);
+      }
+
+      .timeline-item:nth-child(odd) {
+        margin-left: auto;
+        padding-left: 3rem;
+      }
+
+      .timeline-item:nth-child(even) {
+        padding-right: 3rem;
+        text-align: right;
+      }
+
+      .timeline-dot {
+        position: absolute;
+        top: 0;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: var(--golden-divine);
+        box-shadow: 0 0 20px var(--om-glow);
+      }
+
+      .timeline-item:nth-child(odd) .timeline-dot {
+        left: -10px;
+      }
+
+      .timeline-item:nth-child(even) .timeline-dot {
+        right: -10px;
+      }
+
+      .timeline-time {
+        font-family: "Cinzel", serif;
+        color: var(--golden-divine);
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .timeline-content {
+        font-size: 1.1rem;
+        line-height: 1.7;
+      }
+
+      /* Footer */
+      footer {
+        text-align: center;
+        padding: 3rem 5%;
+        background: rgba(10, 14, 39, 0.8);
+        border-top: 1px solid rgba(255, 215, 0, 0.2);
+      }
+
+      footer p {
+        font-size: 1.1rem;
+        color: var(--moonlight);
+        opacity: 0.8;
+      }
+
+      .footer-om {
+        font-size: 2rem;
+        margin: 1rem 0;
+        color: var(--golden-divine);
+      }
+
+      /* Scroll Animation */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.6s,
+          transform 0.6s;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        nav {
+          padding: 1.5rem 5%;
+        }
+
+        .logo {
+          font-size: 1.4rem;
+        }
+
+        .nav-links {
+          gap: 1.5rem;
+        }
+
+        .nav-links a {
+          font-size: 0.9rem;
+        }
+
+        .hero h1 {
+          font-size: 3rem;
+        }
+
+        .hero .subtitle {
+          font-size: 1.3rem;
+        }
+
+        .om-symbol {
+          font-size: 5rem;
+        }
+
+        .section-title {
+          font-size: 2.5rem;
+        }
+
+        .timeline::before {
+          left: 0;
+        }
+
+        .timeline-item {
+          width: 100%;
+          padding-left: 3rem !important;
+          padding-right: 0 !important;
+          text-align: left !important;
+        }
+
+        .timeline-item .timeline-dot {
+          left: -10px !important;
+          right: auto !important;
+        }
+
+        .mantra-text {
+          font-size: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="cosmic-bg">
+      <div class="stars"></div>
+    </div>
+
+    <nav>
+      <div class="logo">SHIVRATRI</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#significance">Significance</a></li>
+        <li><a href="#rituals">Rituals</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="om-symbol">ॐ</div>
+      <h1>Maha Shivratri</h1>
+      <p class="subtitle">The Great Night of Lord Shiva</p>
+      <p class="date">February 26, 2026</p>
+      <button
+        class="cta-button"
+        onclick="
+          document
+            .querySelector('#about')
+            .scrollIntoView({ behavior: 'smooth' })
+        "
+      >
+        Explore the Sacred Journey
+      </button>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">The Divine Celebration</h2>
+      <div class="content-grid">
+        <div class="card fade-in">
+          <span class="card-icon">🌙</span>
+          <h3>Sacred Night</h3>
+          <p>
+            Maha Shivratri, the 'Great Night of Shiva', is observed on the
+            darkest night of the lunar month, symbolizing the victory of light
+            over darkness and ignorance.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🔱</span>
+          <h3>Divine Union</h3>
+          <p>
+            This auspicious night celebrates the cosmic marriage of Lord Shiva
+            and Goddess Parvati, representing the union of consciousness and
+            energy.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🕉️</span>
+          <h3>Spiritual Awakening</h3>
+          <p>
+            Devotees observe fasts, perform rituals, and engage in deep
+            meditation to attain spiritual enlightenment and liberation from the
+            cycle of birth and death.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="significance" class="significance">
+      <h2 class="section-title">Significance & Meaning</h2>
+      <div class="significance-content fade-in">
+        <p>
+          Maha Shivratri marks the convergence of
+          <span class="highlight">Shiva and Shakti</span>, the masculine and
+          feminine energies that form the foundation of creation. It is believed
+          that on this night, Lord Shiva performed the
+          <span class="highlight">Tandava</span>, the cosmic dance of creation,
+          preservation, and destruction.
+        </p>
+        <p>
+          According to ancient scriptures, this is also the night when Lord
+          Shiva drank the <span class="highlight">Halahala poison</span> that
+          emerged from the churning of the cosmic ocean, saving the universe
+          from destruction. His throat turned blue, earning him the name
+          <span class="highlight">Neelkanth</span>.
+        </p>
+        <p>
+          For spiritual seekers, Maha Shivratri represents the
+          <span class="highlight">darkest night before enlightenment</span>,
+          when one transcends the limitations of the physical realm to merge
+          with the infinite consciousness.
+        </p>
+      </div>
+      <div class="mantra-box fade-in">
+        <div class="mantra-text">ॐ नमः शिवाय</div>
+        <div class="mantra-translation">
+          Om Namah Shivaya<br />I bow to Lord Shiva
+        </div>
+      </div>
+    </section>
+
+    <section id="rituals">
+      <h2 class="section-title">Sacred Rituals</h2>
+      <div class="content-grid">
+        <div class="card fade-in">
+          <span class="card-icon">🪔</span>
+          <h3>Night Vigil</h3>
+          <p>
+            Devotees stay awake throughout the night, engaging in prayers,
+            chanting, and meditation to honor Lord Shiva's cosmic dance.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🥛</span>
+          <h3>Abhishekam</h3>
+          <p>
+            The Shiva Linga is bathed with milk, honey, yogurt, ghee, and water
+            while chanting sacred mantras to purify the soul.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🌿</span>
+          <h3>Bilva Leaves</h3>
+          <p>
+            Offering bilva (bel) leaves is considered highly auspicious, as they
+            represent the trinity of Brahma, Vishnu, and Shiva.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🔔</span>
+          <h3>Temple Worship</h3>
+          <p>
+            Devotees visit Shiva temples, perform prayers four times during the
+            night, representing the four yugas or cosmic ages.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">📿</span>
+          <h3>Mantra Chanting</h3>
+          <p>
+            Continuous recitation of "Om Namah Shivaya" and other sacred hymns
+            creates powerful vibrations for spiritual transformation.
+          </p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🧘</span>
+          <h3>Meditation</h3>
+          <p>
+            Deep meditation and yoga practices help devotees connect with their
+            inner consciousness and experience divine bliss.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline">
+      <h2 class="section-title">Night Watch Timeline</h2>
+      <div class="timeline">
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-time">First Prahar (6 PM - 9 PM)</div>
+          <div class="timeline-content">
+            Begin with purification rituals, offer milk and water to the Shiva
+            Linga, and recite the Shiva Purana.
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-time">Second Prahar (9 PM - 12 AM)</div>
+          <div class="timeline-content">
+            Perform abhishekam with yogurt and honey, chant Rudram, and offer
+            bilva leaves representing sattvic qualities.
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-time">Third Prahar (12 AM - 3 AM)</div>
+          <div class="timeline-content">
+            The most auspicious time. Offer ghee and sacred herbs, engage in
+            deep meditation, and chant the Maha Mrityunjaya Mantra.
+          </div>
+        </div>
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-time">Fourth Prahar (3 AM - 6 AM)</div>
+          <div class="timeline-content">
+            Complete the final abhishekam, perform aarti, and break the fast
+            with prasad as dawn approaches.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-om">ॐ</div>
+      <p>
+        May Lord Shiva bless you with peace, prosperity, and spiritual
+        enlightenment
+      </p>
+      <p style="margin-top: 1rem; font-size: 0.9rem">Har Har Mahadev</p>
+    </footer>
+
+    <script>
+      // Smooth scroll animation observer
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".fade-in").forEach((el) => {
+        observer.observe(el);
+      });
+
+      // Parallax effect for cosmic background
+      document.addEventListener("mousemove", (e) => {
+        const stars = document.querySelector(".stars");
+        const moveX = (e.clientX - window.innerWidth / 2) * 0.01;
+        const moveY = (e.clientY - window.innerHeight / 2) * 0.01;
+        stars.style.transform = `translate(${moveX}px, ${moveY}px)`;
+      });
+
+      // Add floating animation to Om symbol
+      const omSymbol = document.querySelector(".om-symbol");
+      let rotation = 0;
+
+      setInterval(() => {
+        rotation += 0.1;
+        omSymbol.style.transform = `scale(${1 + Math.sin(rotation) * 0.05})`;
+      }, 50);
+    </script>
+  </body>
+</html>
